@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:57:54.000052-05:00",
+  "updated": "2026-11-29T15:54:35.840139-05:00",
   "events": {
     "ceb72139ee3ba29abd9c5b29e7ff@montreal-performing-arts": {
       "source": "la-chapelle",
@@ -50,6 +50,58 @@
       "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
       "url": "https://lachapelle.tuxedobillet.com/main/thomas-lapointe",
       "description": "Thomas Lapointe  - About cruising : Lignes de désir  à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "6402f5061e07f68082729abf9db6@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-22T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-22T20:30:00-04:00",
+      "end": "2027-03-22T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "372b5ca2dd24dda1a8354184991f@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-23T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-23T20:30:00-04:00",
+      "end": "2027-03-23T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a2179088e50480bbc3bff9268065@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-24T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-24T20:30:00-04:00",
+      "end": "2027-03-24T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "cdc787ef4965116a233acdea0c54@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-25T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-25T20:30:00-04:00",
+      "end": "2027-03-25T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -365,84 +417,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "6402f5061e07f68082729abf9db6@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-22T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-22T20:30:00-04:00",
-      "end": "2027-03-22T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "372b5ca2dd24dda1a8354184991f@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-23T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-23T20:30:00-04:00",
-      "end": "2027-03-23T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a2179088e50480bbc3bff9268065@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-24T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-24T20:30:00-04:00",
-      "end": "2027-03-24T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "cdc787ef4965116a233acdea0c54@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-25T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-25T20:30:00-04:00",
-      "end": "2027-03-25T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "c058e348b3c07034a27431840313@montreal-performing-arts": {
-      "source": "tangente",
-      "source_id": "piece-of-mind-collective-maude-lecours-gabrielle-marquis-2026-11-30T19:00:00-05:00",
-      "title": "Maude Lecours & Gabrielle Marquis + Piece of Mind Collective",
-      "start": "2026-11-30T19:00:00-05:00",
-      "end": null,
-      "venue": "Tangente — Édifice Wilder",
-      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
-      "url": "https://tangentedanse.ca/evenement/piece-of-mind-collective-maude-lecours-gabrielle-marquis/",
-      "description": "Contemporary dance performance.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "cb80849e03f311f2b074484d2484@montreal-performing-arts": {
-      "source": "tangente",
-      "source_id": "piece-of-mind-collective-maude-lecours-gabrielle-marquis-2026-12-02T19:00:00-05:00",
-      "title": "Maude Lecours & Gabrielle Marquis + Piece of Mind Collective",
-      "start": "2026-12-02T19:00:00-05:00",
-      "end": null,
-      "venue": "Tangente — Édifice Wilder",
-      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
-      "url": "https://tangentedanse.ca/evenement/piece-of-mind-collective-maude-lecours-gabrielle-marquis/",
-      "description": "Contemporary dance performance.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "14dadbe5e49b0394d4cfcd48039d@montreal-performing-arts": {
       "source": "tangente",
       "source_id": "alexandre-morin-jessica-muszynski-2026-12-09T19:25:00-05:00",
@@ -491,6 +465,32 @@
       "venue": "Tangente — Édifice Wilder",
       "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
       "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
+      "description": "Contemporary dance performance.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "c058e348b3c07034a27431840313@montreal-performing-arts": {
+      "source": "tangente",
+      "source_id": "piece-of-mind-collective-maude-lecours-gabrielle-marquis-2026-11-30T19:00:00-05:00",
+      "title": "Maude Lecours & Gabrielle Marquis + Piece of Mind Collective",
+      "start": "2026-11-30T19:00:00-05:00",
+      "end": null,
+      "venue": "Tangente — Édifice Wilder",
+      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
+      "url": "https://tangentedanse.ca/evenement/piece-of-mind-collective-maude-lecours-gabrielle-marquis/",
+      "description": "Contemporary dance performance.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "cb80849e03f311f2b074484d2484@montreal-performing-arts": {
+      "source": "tangente",
+      "source_id": "piece-of-mind-collective-maude-lecours-gabrielle-marquis-2026-12-02T19:00:00-05:00",
+      "title": "Maude Lecours & Gabrielle Marquis + Piece of Mind Collective",
+      "start": "2026-12-02T19:00:00-05:00",
+      "end": null,
+      "venue": "Tangente — Édifice Wilder",
+      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
+      "url": "https://tangentedanse.ca/evenement/piece-of-mind-collective-maude-lecours-gabrielle-marquis/",
       "description": "Contemporary dance performance.",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -546,58 +546,6 @@
       "description": "Contemporary dance performance.",
       "status": "CONFIRMED",
       "missing_runs": 0
-    },
-    "246bb2768f3ff2026c721ee0bde8@montreal-performing-arts": {
-      "source": "mai",
-      "source_id": "19108-2026-12-05T12:00:00-05:00",
-      "title": "exposition pop-up voisin·es de milton-parc",
-      "start": "2026-12-05T12:00:00-05:00",
-      "end": null,
-      "venue": "MAI (Montréal, arts interculturels)",
-      "address": "3680 rue Jeanne-Mance, Montréal, QC H2X 2K5",
-      "url": "https://m-a-i.qc.ca/evenement/popup-miltonparc/",
-      "description": "Intercultural and interdisciplinary performance.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "0bb31a2dbe78dc2a05a7eda94625@montreal-performing-arts": {
-      "source": "mai",
-      "source_id": "19108-2026-12-06T12:00:00-05:00",
-      "title": "exposition pop-up voisin·es de milton-parc",
-      "start": "2026-12-06T12:00:00-05:00",
-      "end": null,
-      "venue": "MAI (Montréal, arts interculturels)",
-      "address": "3680 rue Jeanne-Mance, Montréal, QC H2X 2K5",
-      "url": "https://m-a-i.qc.ca/evenement/popup-miltonparc/",
-      "description": "Intercultural and interdisciplinary performance.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "84ebe0a95f589e493580f198aec3@montreal-performing-arts": {
-      "source": "mai",
-      "source_id": "19108-2026-12-07T12:00:00-05:00",
-      "title": "exposition pop-up voisin·es de milton-parc",
-      "start": "2026-12-07T12:00:00-05:00",
-      "end": null,
-      "venue": "MAI (Montréal, arts interculturels)",
-      "address": "3680 rue Jeanne-Mance, Montréal, QC H2X 2K5",
-      "url": "https://m-a-i.qc.ca/evenement/popup-miltonparc/",
-      "description": "Intercultural and interdisciplinary performance.",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "ce68e085fe6a3bc879f744f39fa4@montreal-performing-arts": {
-      "source": "tangente",
-      "source_id": "piece-of-mind-collective-maude-lecours-gabrielle-marquis-2026-11-28T19:29:00-05:00",
-      "title": "Maude Lecours & Gabrielle Marquis + Piece of Mind Collective",
-      "start": "2026-11-28T19:29:00-05:00",
-      "end": null,
-      "venue": "Tangente — Édifice Wilder",
-      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
-      "url": "https://tangentedanse.ca/evenement/piece-of-mind-collective-maude-lecours-gabrielle-marquis/",
-      "description": "Contemporary dance performance.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
     },
     "f61bb52af61af8b212edc6d9b084@montreal-performing-arts": {
       "source": "agora",
@@ -729,6 +677,58 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "246bb2768f3ff2026c721ee0bde8@montreal-performing-arts": {
+      "source": "mai",
+      "source_id": "19108-2026-12-05T12:00:00-05:00",
+      "title": "exposition pop-up voisin·es de milton-parc",
+      "start": "2026-12-05T12:00:00-05:00",
+      "end": null,
+      "venue": "MAI (Montréal, arts interculturels)",
+      "address": "3680 rue Jeanne-Mance, Montréal, QC H2X 2K5",
+      "url": "https://m-a-i.qc.ca/evenement/popup-miltonparc/",
+      "description": "Intercultural and interdisciplinary performance.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "0bb31a2dbe78dc2a05a7eda94625@montreal-performing-arts": {
+      "source": "mai",
+      "source_id": "19108-2026-12-06T12:00:00-05:00",
+      "title": "exposition pop-up voisin·es de milton-parc",
+      "start": "2026-12-06T12:00:00-05:00",
+      "end": null,
+      "venue": "MAI (Montréal, arts interculturels)",
+      "address": "3680 rue Jeanne-Mance, Montréal, QC H2X 2K5",
+      "url": "https://m-a-i.qc.ca/evenement/popup-miltonparc/",
+      "description": "Intercultural and interdisciplinary performance.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "84ebe0a95f589e493580f198aec3@montreal-performing-arts": {
+      "source": "mai",
+      "source_id": "19108-2026-12-07T12:00:00-05:00",
+      "title": "exposition pop-up voisin·es de milton-parc",
+      "start": "2026-12-07T12:00:00-05:00",
+      "end": null,
+      "venue": "MAI (Montréal, arts interculturels)",
+      "address": "3680 rue Jeanne-Mance, Montréal, QC H2X 2K5",
+      "url": "https://m-a-i.qc.ca/evenement/popup-miltonparc/",
+      "description": "Intercultural and interdisciplinary performance.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "ce68e085fe6a3bc879f744f39fa4@montreal-performing-arts": {
+      "source": "tangente",
+      "source_id": "piece-of-mind-collective-maude-lecours-gabrielle-marquis-2026-11-28T19:29:00-05:00",
+      "title": "Maude Lecours & Gabrielle Marquis + Piece of Mind Collective",
+      "start": "2026-11-28T19:29:00-05:00",
+      "end": null,
+      "venue": "Tangente — Édifice Wilder",
+      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
+      "url": "https://tangentedanse.ca/evenement/piece-of-mind-collective-maude-lecours-gabrielle-marquis/",
+      "description": "Contemporary dance performance.",
+      "status": "CANCELLED",
+      "missing_runs": 2
+    },
     "43a2b2dde5398332d394ffd651f2@montreal-performing-arts": {
       "source": "tangente",
       "source_id": "piece-of-mind-collective-maude-lecours-gabrielle-marquis-2026-12-01T19:00:00-05:00",
@@ -740,7 +740,7 @@
       "url": "https://tangentedanse.ca/evenement/piece-of-mind-collective-maude-lecours-gabrielle-marquis/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 33
+      "missing_runs": 34
     }
   }
 }

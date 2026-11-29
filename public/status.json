@@ -1,13 +1,12 @@
 {
-  "generated": "2026-11-29T02:57:54.000052-05:00",
-  "count": 56,
-  "cancelled": 1,
+  "generated": "2026-11-29T15:54:35.840139-05:00",
+  "count": 55,
+  "cancelled": 2,
   "sources": {
     "la-chapelle": 32,
     "tangente": 10,
+    "agora": 13,
     "mai": 3
   },
-  "errors": {
-    "agora": "Expecting value: line 1 column 1 (char 0)"
-  }
+  "errors": {}
 }
