@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-05T15:55:10.144671-05:00",
+  "generated": "2026-12-06T03:11:50.376583-05:00",
   "count": 61,
-  "cancelled": 9,
+  "cancelled": 8,
   "sources": {
     "la-chapelle": 32,
     "tangente": 8,
-    "agora": 21,
-    "mai": 3
+    "agora": 20,
+    "mai": 2
   },
   "errors": {}
 }
