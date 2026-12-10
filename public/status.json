@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-09T06:59:25.390418-05:00",
-  "count": 60,
+  "generated": "2026-12-09T22:41:08.878865-05:00",
+  "count": 61,
   "cancelled": 8,
   "sources": {
     "la-chapelle": 33,
     "tangente": 8,
-    "agora": 22
+    "agora": 23
   },
   "errors": {
     "mai": "No current MAI performances found"
