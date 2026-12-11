@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:33:21.995189-05:00",
+  "updated": "2026-12-11T10:48:33.044407-05:00",
   "events": {
     "61ae0d1155b825c03af37e047662@montreal-performing-arts": {
       "source": "la-chapelle",
@@ -27,55 +27,16 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "6402f5061e07f68082729abf9db6@montreal-performing-arts": {
+    "c376dfd6167ecec52fa82b872b0e@montreal-performing-arts": {
       "source": "la-chapelle",
-      "source_id": "slab-2027-03-22T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-22T20:30:00-04:00",
-      "end": "2027-03-22T21:20:00-04:00",
+      "source_id": "tendres-facons-2027-04-10T21:00:00-04:00",
+      "title": "Tendres Façons",
+      "start": "2027-04-10T21:00:00-04:00",
+      "end": "2027-04-10T22:00:00-04:00",
       "venue": "La Chapelle Scènes Contemporaines",
       "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "372b5ca2dd24dda1a8354184991f@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-23T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-23T20:30:00-04:00",
-      "end": "2027-03-23T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a2179088e50480bbc3bff9268065@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-24T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-24T20:30:00-04:00",
-      "end": "2027-03-24T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "cdc787ef4965116a233acdea0c54@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-25T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-25T20:30:00-04:00",
-      "end": "2027-03-25T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
+      "url": "https://lachapelle.tuxedobillet.com/main/sovann-rochon-prom-tep",
+      "description": "Sovann Rochon-Prom Tep - Tendres Façons à La Chapelle",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -456,16 +417,55 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "801a4eca20fcc7fa69fcf1871c54@montreal-performing-arts": {
-      "source": "tangente",
-      "source_id": "alexandre-morin-jessica-muszynski-2026-12-10T19:00:00-05:00",
-      "title": "Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mathilde Heuzé",
-      "start": "2026-12-10T19:00:00-05:00",
-      "end": null,
-      "venue": "Tangente — Édifice Wilder",
-      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
-      "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
-      "description": "Contemporary dance performance.",
+    "6402f5061e07f68082729abf9db6@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-22T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-22T20:30:00-04:00",
+      "end": "2027-03-22T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "372b5ca2dd24dda1a8354184991f@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-23T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-23T20:30:00-04:00",
+      "end": "2027-03-23T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a2179088e50480bbc3bff9268065@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-24T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-24T20:30:00-04:00",
+      "end": "2027-03-24T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "cdc787ef4965116a233acdea0c54@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-25T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-25T20:30:00-04:00",
+      "end": "2027-03-25T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -547,19 +547,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "258ba5bad65463e63aef2221748a@montreal-performing-arts": {
-      "source": "tangente",
-      "source_id": "alexandre-morin-jessica-muszynski-2026-12-09T19:00:00-05:00",
-      "title": "Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mathilde Heuzé",
-      "start": "2026-12-09T19:00:00-05:00",
-      "end": null,
-      "venue": "Tangente — Édifice Wilder",
-      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
-      "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
-      "description": "Contemporary dance performance.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
     "4ed03ca3e3c680db43c93d257ce4@montreal-performing-arts": {
       "source": "agora",
       "source_id": "11146-2027-02-17T18:00:00-05:00",
@@ -612,11 +599,11 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "137cb27cfa43034195acbf5cc0c8@montreal-performing-arts": {
+    "a19b6e9921e7830e7861e579e786@montreal-performing-arts": {
       "source": "agora",
-      "source_id": "11172-2027-03-07T09:00:00-05:00",
+      "source_id": "11172-2027-03-07T10:00:00-05:00",
       "title": "miniNEUF",
-      "start": "2027-03-07T09:00:00-05:00",
+      "start": "2027-03-07T10:00:00-05:00",
       "end": null,
       "venue": "Agora de la danse",
       "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
@@ -682,6 +669,19 @@
       "source_id": "11015-2027-04-08T19:10:00-04:00",
       "title": "(re)collecting journey : une courtepointe éphémère",
       "start": "2027-04-08T19:10:00-04:00",
+      "end": null,
+      "venue": "Agora de la danse",
+      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
+      "url": "https://agoradanse.com/evenement/recollecting-journey-une-courtepointe-ephemere/",
+      "description": "Contemporary dance performance.",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "d226ba79b11ca16025aedd643b43@montreal-performing-arts": {
+      "source": "agora",
+      "source_id": "11015-2027-04-09T19:10:00-04:00",
+      "title": "(re)collecting journey : une courtepointe éphémère",
+      "start": "2027-04-09T19:10:00-04:00",
       "end": null,
       "venue": "Agora de la danse",
       "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
@@ -820,18 +820,31 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "14dadbe5e49b0394d4cfcd48039d@montreal-performing-arts": {
+    "801a4eca20fcc7fa69fcf1871c54@montreal-performing-arts": {
       "source": "tangente",
-      "source_id": "alexandre-morin-jessica-muszynski-2026-12-09T19:25:00-05:00",
+      "source_id": "alexandre-morin-jessica-muszynski-2026-12-10T19:00:00-05:00",
       "title": "Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mathilde Heuzé",
-      "start": "2026-12-09T19:25:00-05:00",
+      "start": "2026-12-10T19:00:00-05:00",
       "end": null,
       "venue": "Tangente — Édifice Wilder",
       "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
       "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
       "description": "Contemporary dance performance.",
-      "status": "CANCELLED",
-      "missing_runs": 15
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "137cb27cfa43034195acbf5cc0c8@montreal-performing-arts": {
+      "source": "agora",
+      "source_id": "11172-2027-03-07T09:00:00-05:00",
+      "title": "miniNEUF",
+      "start": "2027-03-07T09:00:00-05:00",
+      "end": null,
+      "venue": "Agora de la danse",
+      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
+      "url": "https://agoradanse.com/evenement/minineuf/",
+      "description": "Contemporary dance performance.",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
     "ac42f394da88c9cff2558647a3e3@montreal-performing-arts": {
       "source": "tangente",
@@ -844,7 +857,7 @@
       "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 15
+      "missing_runs": 16
     },
     "ebd230a08d5a4837591446ba54ac@montreal-performing-arts": {
       "source": "tangente",
@@ -857,7 +870,7 @@
       "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 15
+      "missing_runs": 16
     },
     "1d92a54dd67f43ff49c9012e9717@montreal-performing-arts": {
       "source": "tangente",
@@ -870,7 +883,7 @@
       "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 15
+      "missing_runs": 16
     },
     "0673dc668336c3bae8149144c28b@montreal-performing-arts": {
       "source": "tangente",
@@ -883,7 +896,7 @@
       "url": "https://tangentedanse.ca/evenement/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 15
+      "missing_runs": 16
     },
     "3b79c45f900cf1012e7107775158@montreal-performing-arts": {
       "source": "tangente",
@@ -896,7 +909,7 @@
       "url": "https://tangentedanse.ca/evenement/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 15
+      "missing_runs": 16
     },
     "56a18096e5cbc2b33f1749676b06@montreal-performing-arts": {
       "source": "tangente",
@@ -909,7 +922,7 @@
       "url": "https://tangentedanse.ca/evenement/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 15
+      "missing_runs": 16
     },
     "6ddb15565bf61e8bbd4b24ee2834@montreal-performing-arts": {
       "source": "tangente",
@@ -922,7 +935,7 @@
       "url": "https://tangentedanse.ca/evenement/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 15
+      "missing_runs": 16
     }
   }
 }

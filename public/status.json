@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-10T18:33:21.995189-05:00",
-  "count": 63,
-  "cancelled": 8,
+  "generated": "2026-12-11T10:48:33.044407-05:00",
+  "count": 65,
+  "cancelled": 7,
   "sources": {
-    "la-chapelle": 35,
-    "tangente": 7
+    "la-chapelle": 36,
+    "tangente": 6,
+    "agora": 24
   },
   "errors": {
-    "agora": "Expecting value: line 1 column 1 (char 0)",
     "mai": "No current MAI performances found"
   }
 }
