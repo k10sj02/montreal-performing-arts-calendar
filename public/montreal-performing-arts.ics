@@ -9,38 +9,8 @@ X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
 SUMMARY:Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mat
  hilde Heuzé
-DTSTART;TZID=America/Toronto:20261210T190000
-DTSTAMP:20261211T154833Z
-UID:801a4eca20fcc7fa69fcf1871c54@montreal-performing-arts
-CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
-DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
- gentedanse.ca/evenement/alexandre-morin-jessica-muszynski/
-LOCATION:Tangente — Édifice Wilder\, 1435 rue De Bleury\, Montréal\, Q
- C H3A 2H7
-STATUS:CONFIRMED
-URL:https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/
-X-MONTREAL-PERFORMING-ARTS-SOURCE:tangente
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mat
- hilde Heuzé
-DTSTART;TZID=America/Toronto:20261210T192500
-DTSTAMP:20261211T154833Z
-UID:ac42f394da88c9cff2558647a3e3@montreal-performing-arts
-CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
-DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
- gentedanse.ca/evenement/alexandre-morin-jessica-muszynski/
-LOCATION:Tangente — Édifice Wilder\, 1435 rue De Bleury\, Montréal\, Q
- C H3A 2H7
-STATUS:CANCELLED
-URL:https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/
-X-MONTREAL-PERFORMING-ARTS-SOURCE:tangente
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mat
- hilde Heuzé
 DTSTART;TZID=America/Toronto:20261211T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:3838a9db023eb3438d59d3b05c6d@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -55,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mat
  hilde Heuzé
 DTSTART;TZID=America/Toronto:20261211T192500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:ebd230a08d5a4837591446ba54ac@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -70,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mat
  hilde Heuzé
 DTSTART;TZID=America/Toronto:20261212T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:78d500b7d2102a6292ee20e428cf@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -85,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mat
  hilde Heuzé
 DTSTART;TZID=America/Toronto:20261212T192500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:1d92a54dd67f43ff49c9012e9717@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -100,7 +70,7 @@ BEGIN:VEVENT
 SUMMARY:KiT!
 DTSTART;TZID=America/Toronto:20261214T193000
 DTEND;TZID=America/Toronto:20261214T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:4879490998eecc276fef6301e979@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Lilia Mestre - KiT! à La Chapelle\nOriginal listing: https://
@@ -115,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:KiT!
 DTSTART;TZID=America/Toronto:20261215T193000
 DTEND;TZID=America/Toronto:20261215T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:ab7f7d193d04da2b81d02e354d7a@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Lilia Mestre - KiT! à La Chapelle\nOriginal listing: https://
@@ -129,7 +99,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski
 DTSTART;TZID=America/Toronto:20261216T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:a55d2aad6e49ceafa4c7d7bc28bc@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -145,7 +115,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski
 DTSTART;TZID=America/Toronto:20261216T192500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:0673dc668336c3bae8149144c28b@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -161,7 +131,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski
 DTSTART;TZID=America/Toronto:20261217T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:d0bcf9169698605eda155749e8f5@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -177,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski
 DTSTART;TZID=America/Toronto:20261217T192500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:3b79c45f900cf1012e7107775158@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -194,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:KiT!
 DTSTART;TZID=America/Toronto:20261217T193000
 DTEND;TZID=America/Toronto:20261217T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:d0d6f2ca22a42b84a0a22705aab6@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Lilia Mestre - KiT! à La Chapelle\nOriginal listing: https://
@@ -208,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski
 DTSTART;TZID=America/Toronto:20261218T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:92077898577ed47c2c7bbfd41d11@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -224,7 +194,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski
 DTSTART;TZID=America/Toronto:20261218T192500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:56a18096e5cbc2b33f1749676b06@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -241,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:KiT!
 DTSTART;TZID=America/Toronto:20261218T193000
 DTEND;TZID=America/Toronto:20261218T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:822bca54b6adca244462cb57beb0@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Lilia Mestre - KiT! à La Chapelle\nOriginal listing: https://
@@ -255,7 +225,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski
 DTSTART;TZID=America/Toronto:20261219T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:1b76a6eb6bd94a77c54f84684c21@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -271,7 +241,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pierre-Marc Ouellette + Jacques Poulin-Denis + Medhi Walerski
 DTSTART;TZID=America/Toronto:20261219T192500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:6ddb15565bf61e8bbd4b24ee2834@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://tan
@@ -288,7 +258,7 @@ BEGIN:VEVENT
 SUMMARY:About cruising : Lignes de désir 
 DTSTART;TZID=America/Toronto:20270111T193000
 DTEND;TZID=America/Toronto:20270111T203500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:ceb72139ee3ba29abd9c5b29e7ff@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Thomas Lapointe  - About cruising : Lignes de désir  à La 
@@ -304,7 +274,7 @@ BEGIN:VEVENT
 SUMMARY:About cruising : Lignes de désir 
 DTSTART;TZID=America/Toronto:20270112T193000
 DTEND;TZID=America/Toronto:20270112T203500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:e83edcc2a0fcd1319be8784cc4d2@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Thomas Lapointe  - About cruising : Lignes de désir  à La 
@@ -320,7 +290,7 @@ BEGIN:VEVENT
 SUMMARY:About cruising : Lignes de désir 
 DTSTART;TZID=America/Toronto:20270113T193000
 DTEND;TZID=America/Toronto:20270113T203500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:604333fd4a6a91cbb72c17920351@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Thomas Lapointe  - About cruising : Lignes de désir  à La 
@@ -336,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:About cruising : Lignes de désir 
 DTSTART;TZID=America/Toronto:20270114T193000
 DTEND;TZID=America/Toronto:20270114T203500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:60758a3e718d2562a0dd9ee4617d@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Thomas Lapointe  - About cruising : Lignes de désir  à La 
@@ -352,7 +322,7 @@ BEGIN:VEVENT
 SUMMARY:About cruising : Lignes de désir 
 DTSTART;TZID=America/Toronto:20270115T193000
 DTEND;TZID=America/Toronto:20270115T203500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:3e604f4cce6a7d1bff0233bb10fa@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Thomas Lapointe  - About cruising : Lignes de désir  à La 
@@ -368,7 +338,7 @@ BEGIN:VEVENT
 SUMMARY:Akuteu
 DTSTART;TZID=America/Toronto:20270127T193000
 DTEND;TZID=America/Toronto:20270127T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:3a9d59ececac019edddc34d82395@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Soleil Launière - Akuteu à La Chapelle\nOriginal listing: ht
@@ -383,7 +353,7 @@ BEGIN:VEVENT
 SUMMARY:Akuteu
 DTSTART;TZID=America/Toronto:20270128T193000
 DTEND;TZID=America/Toronto:20270128T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:f9d3f2f1d4efd9a25af0a5784313@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Soleil Launière - Akuteu à La Chapelle\nOriginal listing: ht
@@ -398,7 +368,7 @@ BEGIN:VEVENT
 SUMMARY:Akuteu
 DTSTART;TZID=America/Toronto:20270129T193000
 DTEND;TZID=America/Toronto:20270129T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:17a3f8a8dc2dd5adaa307dded2da@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Soleil Launière - Akuteu à La Chapelle\nOriginal listing: ht
@@ -413,7 +383,7 @@ BEGIN:VEVENT
 SUMMARY:Akuteu
 DTSTART;TZID=America/Toronto:20270130T150000
 DTEND;TZID=America/Toronto:20270130T161500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:451b3ef689d70ac9de779543b0d7@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Soleil Launière - Akuteu à La Chapelle\nOriginal listing: ht
@@ -428,7 +398,7 @@ BEGIN:VEVENT
 SUMMARY:Akuteu
 DTSTART;TZID=America/Toronto:20270130T193000
 DTEND;TZID=America/Toronto:20270130T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:b432d7cb2ba6abc3dfa9a95a09bf@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Soleil Launière - Akuteu à La Chapelle\nOriginal listing: ht
@@ -442,7 +412,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Euphoric Thresholds
 DTSTART;TZID=America/Toronto:20270202T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:d1b5cfa280fea25dec9d8049a579@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -456,7 +426,7 @@ BEGIN:VEVENT
 SUMMARY:Akuteu
 DTSTART;TZID=America/Toronto:20270202T193000
 DTEND;TZID=America/Toronto:20270202T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:4d2dec82c067b152cc64db5464f4@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Soleil Launière - Akuteu à La Chapelle\nOriginal listing: ht
@@ -470,7 +440,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Euphoric Thresholds
 DTSTART;TZID=America/Toronto:20270203T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:df33bbdcd585ee315f6a235603b9@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -484,7 +454,7 @@ BEGIN:VEVENT
 SUMMARY:Akuteu
 DTSTART;TZID=America/Toronto:20270203T193000
 DTEND;TZID=America/Toronto:20270203T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:759421c8736f0ef30d29b1feba98@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Soleil Launière - Akuteu à La Chapelle\nOriginal listing: ht
@@ -498,7 +468,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Euphoric Thresholds
 DTSTART;TZID=America/Toronto:20270204T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:71c502a69065cb67c6106981b128@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -512,7 +482,7 @@ BEGIN:VEVENT
 SUMMARY:Akuteu
 DTSTART;TZID=America/Toronto:20270204T193000
 DTEND;TZID=America/Toronto:20270204T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:3e9a8f3180d27e87e4c19d72b06e@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Soleil Launière - Akuteu à La Chapelle\nOriginal listing: ht
@@ -526,7 +496,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Euphoric Thresholds
 DTSTART;TZID=America/Toronto:20270205T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:3d25a1e0140a1dd2b7664cf5fef9@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -540,7 +510,7 @@ BEGIN:VEVENT
 SUMMARY:Akuteu
 DTSTART;TZID=America/Toronto:20270205T193000
 DTEND;TZID=America/Toronto:20270205T204500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:7bf18dca640c8fb0428b4aa5e5de@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Soleil Launière - Akuteu à La Chapelle\nOriginal listing: ht
@@ -555,7 +525,7 @@ BEGIN:VEVENT
 SUMMARY:Akuteu
 DTSTART;TZID=America/Toronto:20270206T150000
 DTEND;TZID=America/Toronto:20270206T161500
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:9f54b691d78b8907f889fe85f418@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Soleil Launière - Akuteu à La Chapelle\nOriginal listing: ht
@@ -569,7 +539,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Euphoric Thresholds
 DTSTART;TZID=America/Toronto:20270206T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:52f9c36428a46285531a1bb7cc37@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -583,7 +553,7 @@ BEGIN:VEVENT
 SUMMARY:NOLI
 DTSTART;TZID=America/Toronto:20270215T193000
 DTEND;TZID=America/Toronto:20270215T193000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:96f057951d7bd99610167f6da87c@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Virginie Daigle \, Alexis Diamond - NOLI à La Chapelle\nOrigi
@@ -600,7 +570,7 @@ BEGIN:VEVENT
 SUMMARY:NOLI
 DTSTART;TZID=America/Toronto:20270216T193000
 DTEND;TZID=America/Toronto:20270216T193000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:f25dba5207cb249b8c1d0c4bba92@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Virginie Daigle \, Alexis Diamond - NOLI à La Chapelle\nOrigi
@@ -616,7 +586,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vers le haut pays
 DTSTART;TZID=America/Toronto:20270217T180000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:4ed03ca3e3c680db43c93d257ce4@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -629,7 +599,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vers le haut pays
 DTSTART;TZID=America/Toronto:20270218T180000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:b2178fba0d2c20fcc2dbb73229c9@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -643,7 +613,7 @@ BEGIN:VEVENT
 SUMMARY:NOLI
 DTSTART;TZID=America/Toronto:20270218T193000
 DTEND;TZID=America/Toronto:20270218T193000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:99304b903f50afd1acec6aae57c3@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Virginie Daigle \, Alexis Diamond - NOLI à La Chapelle\nOrigi
@@ -659,7 +629,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vers le haut pays
 DTSTART;TZID=America/Toronto:20270219T180000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:884a353296a2087f0a82207a30d1@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -673,7 +643,7 @@ BEGIN:VEVENT
 SUMMARY:NOLI
 DTSTART;TZID=America/Toronto:20270219T193000
 DTEND;TZID=America/Toronto:20270219T193000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:65c2ebe3a7f95f76bc0906f2af9d@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Virginie Daigle \, Alexis Diamond - NOLI à La Chapelle\nOrigi
@@ -689,7 +659,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vers le haut pays
 DTSTART;TZID=America/Toronto:20270220T143000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:94d845dc0e6b7d18f8d5ee55a59f@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -703,7 +673,7 @@ BEGIN:VEVENT
 SUMMARY:NOLI
 DTSTART;TZID=America/Toronto:20270220T193000
 DTEND;TZID=America/Toronto:20270220T193000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:d87450e1b59529f48b5fe8f85d2e@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Virginie Daigle \, Alexis Diamond - NOLI à La Chapelle\nOrigi
@@ -720,7 +690,7 @@ BEGIN:VEVENT
 SUMMARY:NOLI
 DTSTART;TZID=America/Toronto:20270223T193000
 DTEND;TZID=America/Toronto:20270223T193000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:be6764fec48494711b563c0ec90b@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Virginie Daigle \, Alexis Diamond - NOLI à La Chapelle\nOrigi
@@ -736,7 +706,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LABOUR
 DTSTART;TZID=America/Toronto:20270224T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:e6985c20256ef18dd24f60f376a2@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -749,7 +719,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LABOUR
 DTSTART;TZID=America/Toronto:20270225T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:742f9933a6c5847ecc6fe57b0370@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -763,7 +733,7 @@ BEGIN:VEVENT
 SUMMARY:NOLI
 DTSTART;TZID=America/Toronto:20270225T193000
 DTEND;TZID=America/Toronto:20270225T193000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:0347ab65852a435e976bfb5540c8@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Virginie Daigle \, Alexis Diamond - NOLI à La Chapelle\nOrigi
@@ -779,7 +749,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LABOUR
 DTSTART;TZID=America/Toronto:20270226T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:509115ea7fedda004a4dc1af3afa@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -793,7 +763,7 @@ BEGIN:VEVENT
 SUMMARY:NOLI
 DTSTART;TZID=America/Toronto:20270226T193000
 DTEND;TZID=America/Toronto:20270226T193000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:e0b2be24895599a0da5159c062eb@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Virginie Daigle \, Alexis Diamond - NOLI à La Chapelle\nOrigi
@@ -810,7 +780,7 @@ BEGIN:VEVENT
 SUMMARY:NOLI
 DTSTART;TZID=America/Toronto:20270227T150000
 DTEND;TZID=America/Toronto:20270227T150000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:60fc161bd76d558c6596900f97c7@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Virginie Daigle \, Alexis Diamond - NOLI à La Chapelle\nOrigi
@@ -827,7 +797,7 @@ BEGIN:VEVENT
 SUMMARY:NOLI
 DTSTART;TZID=America/Toronto:20270227T193000
 DTEND;TZID=America/Toronto:20270227T193000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:a4ebb7ec4acd10e49682ba0c6016@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Virginie Daigle \, Alexis Diamond - NOLI à La Chapelle\nOrigi
@@ -843,20 +813,20 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:miniNEUF
 DTSTART;TZID=America/Toronto:20270307T090000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:137cb27cfa43034195acbf5cc0c8@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
  radanse.com/evenement/minineuf/
 LOCATION:Agora de la danse\, 1435 rue De Bleury\, Montréal\, QC H3A 2H7
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://agoradanse.com/evenement/minineuf/
 X-MONTREAL-PERFORMING-ARTS-SOURCE:agora
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:miniNEUF
 DTSTART;TZID=America/Toronto:20270307T100000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:a19b6e9921e7830e7861e579e786@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -869,7 +839,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tuning
 DTSTART;TZID=America/Toronto:20270317T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:4c0311eaccdb8eadacd6ad42f0c4@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -882,7 +852,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tuning
 DTSTART;TZID=America/Toronto:20270318T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:74412b86a6215f0e91774c2f4846@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -895,7 +865,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tuning
 DTSTART;TZID=America/Toronto:20270319T190000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:d3100c43c7b518c19d72f71b6a95@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -909,7 +879,7 @@ BEGIN:VEVENT
 SUMMARY:SLAB
 DTSTART;TZID=America/Toronto:20270322T203000
 DTEND;TZID=America/Toronto:20270322T212000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:6402f5061e07f68082729abf9db6@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Thea Patterson - SLAB à La Chapelle\nOriginal listing: https:
@@ -924,7 +894,7 @@ BEGIN:VEVENT
 SUMMARY:SLAB
 DTSTART;TZID=America/Toronto:20270323T203000
 DTEND;TZID=America/Toronto:20270323T212000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:372b5ca2dd24dda1a8354184991f@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Thea Patterson - SLAB à La Chapelle\nOriginal listing: https:
@@ -939,7 +909,7 @@ BEGIN:VEVENT
 SUMMARY:SLAB
 DTSTART;TZID=America/Toronto:20270324T203000
 DTEND;TZID=America/Toronto:20270324T212000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:a2179088e50480bbc3bff9268065@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Thea Patterson - SLAB à La Chapelle\nOriginal listing: https:
@@ -954,7 +924,7 @@ BEGIN:VEVENT
 SUMMARY:SLAB
 DTSTART;TZID=America/Toronto:20270325T203000
 DTEND;TZID=America/Toronto:20270325T212000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:cdc787ef4965116a233acdea0c54@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Thea Patterson - SLAB à La Chapelle\nOriginal listing: https:
@@ -968,7 +938,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dégustation chorégraphique
 DTSTART;TZID=America/Toronto:20270402T180000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:905cee556a127514435b18c0d437@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -981,7 +951,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dégustation chorégraphique
 DTSTART;TZID=America/Toronto:20270403T160000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:f9ceb6f5ca81f516f544cb205e45@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -994,7 +964,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:(re)collecting journey : une courtepointe éphémère
 DTSTART;TZID=America/Toronto:20270407T191000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:fc703417776ab4b5b4f97ed3eebc@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -1008,7 +978,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:(re)collecting journey : une courtepointe éphémère
 DTSTART;TZID=America/Toronto:20270408T191000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:5342d3e15f2c51f78b1c8029cd3e@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -1023,7 +993,7 @@ BEGIN:VEVENT
 SUMMARY:Tendres Façons
 DTSTART;TZID=America/Toronto:20270408T210000
 DTEND;TZID=America/Toronto:20270408T220000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:61ae0d1155b825c03af37e047662@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Sovann Rochon-Prom Tep - Tendres Façons à La Chapelle\nOrig
@@ -1038,7 +1008,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:(re)collecting journey : une courtepointe éphémère
 DTSTART;TZID=America/Toronto:20270409T191000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:d226ba79b11ca16025aedd643b43@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Contemporary dance performance.\nOriginal listing: https://ago
@@ -1053,7 +1023,7 @@ BEGIN:VEVENT
 SUMMARY:Tendres Façons
 DTSTART;TZID=America/Toronto:20270409T210000
 DTEND;TZID=America/Toronto:20270409T220000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:9edbed7a7cfef0800d5bfbffe09d@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Sovann Rochon-Prom Tep - Tendres Façons à La Chapelle\nOrig
@@ -1069,8 +1039,24 @@ BEGIN:VEVENT
 SUMMARY:Tendres Façons
 DTSTART;TZID=America/Toronto:20270410T210000
 DTEND;TZID=America/Toronto:20270410T220000
-DTSTAMP:20261211T154833Z
+DTSTAMP:20261212T095539Z
 UID:c376dfd6167ecec52fa82b872b0e@montreal-performing-arts
+CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
+DESCRIPTION:Sovann Rochon-Prom Tep - Tendres Façons à La Chapelle\nOrig
+ inal listing: https://lachapelle.tuxedobillet.com/main/sovann-rochon-prom-
+ tep
+LOCATION:La Chapelle Scènes Contemporaines\, 3700 rue Saint-Dominique\, M
+ ontréal\, QC H2X 2X8
+STATUS:CONFIRMED
+URL:https://lachapelle.tuxedobillet.com/main/sovann-rochon-prom-tep
+X-MONTREAL-PERFORMING-ARTS-SOURCE:la-chapelle
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tendres Façons
+DTSTART;TZID=America/Toronto:20270411T170000
+DTEND;TZID=America/Toronto:20270411T180000
+DTSTAMP:20261212T095539Z
+UID:a9b58324574f214d8e17ede7f347@montreal-performing-arts
 CATEGORIES:Performing Arts\,Theatre\,Dance\,Performance
 DESCRIPTION:Sovann Rochon-Prom Tep - Tendres Façons à La Chapelle\nOrig
  inal listing: https://lachapelle.tuxedobillet.com/main/sovann-rochon-prom-

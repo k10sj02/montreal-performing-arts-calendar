@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:48:33.044407-05:00",
+  "updated": "2026-12-12T04:55:39.419850-05:00",
   "events": {
     "61ae0d1155b825c03af37e047662@montreal-performing-arts": {
       "source": "la-chapelle",
@@ -37,6 +37,123 @@
       "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
       "url": "https://lachapelle.tuxedobillet.com/main/sovann-rochon-prom-tep",
       "description": "Sovann Rochon-Prom Tep - Tendres Façons à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a9b58324574f214d8e17ede7f347@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "tendres-facons-2027-04-11T17:00:00-04:00",
+      "title": "Tendres Façons",
+      "start": "2027-04-11T17:00:00-04:00",
+      "end": "2027-04-11T18:00:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/sovann-rochon-prom-tep",
+      "description": "Sovann Rochon-Prom Tep - Tendres Façons à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "6402f5061e07f68082729abf9db6@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-22T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-22T20:30:00-04:00",
+      "end": "2027-03-22T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "372b5ca2dd24dda1a8354184991f@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-23T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-23T20:30:00-04:00",
+      "end": "2027-03-23T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a2179088e50480bbc3bff9268065@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-24T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-24T20:30:00-04:00",
+      "end": "2027-03-24T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "cdc787ef4965116a233acdea0c54@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "slab-2027-03-25T20:30:00-04:00",
+      "title": "SLAB",
+      "start": "2027-03-25T20:30:00-04:00",
+      "end": "2027-03-25T21:20:00-04:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
+      "description": "Thea Patterson - SLAB à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "4879490998eecc276fef6301e979@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "kit-2026-12-14T19:30:00-05:00",
+      "title": "KiT!",
+      "start": "2026-12-14T19:30:00-05:00",
+      "end": "2026-12-14T20:45:00-05:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/lilia-mestre",
+      "description": "Lilia Mestre - KiT! à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "ab7f7d193d04da2b81d02e354d7a@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "kit-2026-12-15T19:30:00-05:00",
+      "title": "KiT!",
+      "start": "2026-12-15T19:30:00-05:00",
+      "end": "2026-12-15T20:45:00-05:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/lilia-mestre",
+      "description": "Lilia Mestre - KiT! à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "d0d6f2ca22a42b84a0a22705aab6@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "kit-2026-12-17T19:30:00-05:00",
+      "title": "KiT!",
+      "start": "2026-12-17T19:30:00-05:00",
+      "end": "2026-12-17T20:45:00-05:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/lilia-mestre",
+      "description": "Lilia Mestre - KiT! à La Chapelle",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "822bca54b6adca244462cb57beb0@montreal-performing-arts": {
+      "source": "la-chapelle",
+      "source_id": "kit-2026-12-18T19:30:00-05:00",
+      "title": "KiT!",
+      "start": "2026-12-18T19:30:00-05:00",
+      "end": "2026-12-18T20:45:00-05:00",
+      "venue": "La Chapelle Scènes Contemporaines",
+      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
+      "url": "https://lachapelle.tuxedobillet.com/main/lilia-mestre",
+      "description": "Lilia Mestre - KiT! à La Chapelle",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -362,123 +479,6 @@
       "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
       "url": "https://lachapelle.tuxedobillet.com/main/virginie-daigle-alexis-diamond-ou-infinitheatre-talisman",
       "description": "Virginie Daigle , Alexis Diamond - NOLI à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "4879490998eecc276fef6301e979@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "kit-2026-12-14T19:30:00-05:00",
-      "title": "KiT!",
-      "start": "2026-12-14T19:30:00-05:00",
-      "end": "2026-12-14T20:45:00-05:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/lilia-mestre",
-      "description": "Lilia Mestre - KiT! à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "ab7f7d193d04da2b81d02e354d7a@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "kit-2026-12-15T19:30:00-05:00",
-      "title": "KiT!",
-      "start": "2026-12-15T19:30:00-05:00",
-      "end": "2026-12-15T20:45:00-05:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/lilia-mestre",
-      "description": "Lilia Mestre - KiT! à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "d0d6f2ca22a42b84a0a22705aab6@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "kit-2026-12-17T19:30:00-05:00",
-      "title": "KiT!",
-      "start": "2026-12-17T19:30:00-05:00",
-      "end": "2026-12-17T20:45:00-05:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/lilia-mestre",
-      "description": "Lilia Mestre - KiT! à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "822bca54b6adca244462cb57beb0@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "kit-2026-12-18T19:30:00-05:00",
-      "title": "KiT!",
-      "start": "2026-12-18T19:30:00-05:00",
-      "end": "2026-12-18T20:45:00-05:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/lilia-mestre",
-      "description": "Lilia Mestre - KiT! à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "6402f5061e07f68082729abf9db6@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-22T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-22T20:30:00-04:00",
-      "end": "2027-03-22T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "372b5ca2dd24dda1a8354184991f@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-23T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-23T20:30:00-04:00",
-      "end": "2027-03-23T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a2179088e50480bbc3bff9268065@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-24T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-24T20:30:00-04:00",
-      "end": "2027-03-24T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "cdc787ef4965116a233acdea0c54@montreal-performing-arts": {
-      "source": "la-chapelle",
-      "source_id": "slab-2027-03-25T20:30:00-04:00",
-      "title": "SLAB",
-      "start": "2027-03-25T20:30:00-04:00",
-      "end": "2027-03-25T21:20:00-04:00",
-      "venue": "La Chapelle Scènes Contemporaines",
-      "address": "3700 rue Saint-Dominique, Montréal, QC H2X 2X8",
-      "url": "https://lachapelle.tuxedobillet.com/main/thea-patterson",
-      "description": "Thea Patterson - SLAB à La Chapelle",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "3838a9db023eb3438d59d3b05c6d@montreal-performing-arts": {
-      "source": "tangente",
-      "source_id": "alexandre-morin-jessica-muszynski-2026-12-11T19:00:00-05:00",
-      "title": "Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mathilde Heuzé",
-      "start": "2026-12-11T19:00:00-05:00",
-      "end": null,
-      "venue": "Tangente — Édifice Wilder",
-      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
-      "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
-      "description": "Contemporary dance performance.",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -820,11 +820,11 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "801a4eca20fcc7fa69fcf1871c54@montreal-performing-arts": {
+    "3838a9db023eb3438d59d3b05c6d@montreal-performing-arts": {
       "source": "tangente",
-      "source_id": "alexandre-morin-jessica-muszynski-2026-12-10T19:00:00-05:00",
+      "source_id": "alexandre-morin-jessica-muszynski-2026-12-11T19:00:00-05:00",
       "title": "Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mathilde Heuzé",
-      "start": "2026-12-10T19:00:00-05:00",
+      "start": "2026-12-11T19:00:00-05:00",
       "end": null,
       "venue": "Tangente — Édifice Wilder",
       "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
@@ -843,21 +843,8 @@
       "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
       "url": "https://agoradanse.com/evenement/minineuf/",
       "description": "Contemporary dance performance.",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "ac42f394da88c9cff2558647a3e3@montreal-performing-arts": {
-      "source": "tangente",
-      "source_id": "alexandre-morin-jessica-muszynski-2026-12-10T19:25:00-05:00",
-      "title": "Alexandre Morin + Jessica Muszynski + Jean-François Gilède + Mathilde Heuzé",
-      "start": "2026-12-10T19:25:00-05:00",
-      "end": null,
-      "venue": "Tangente — Édifice Wilder",
-      "address": "1435 rue De Bleury, Montréal, QC H3A 2H7",
-      "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
-      "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 16
+      "missing_runs": 2
     },
     "ebd230a08d5a4837591446ba54ac@montreal-performing-arts": {
       "source": "tangente",
@@ -870,7 +857,7 @@
       "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 16
+      "missing_runs": 17
     },
     "1d92a54dd67f43ff49c9012e9717@montreal-performing-arts": {
       "source": "tangente",
@@ -883,7 +870,7 @@
       "url": "https://tangentedanse.ca/evenement/alexandre-morin-jessica-muszynski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 16
+      "missing_runs": 17
     },
     "0673dc668336c3bae8149144c28b@montreal-performing-arts": {
       "source": "tangente",
@@ -896,7 +883,7 @@
       "url": "https://tangentedanse.ca/evenement/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 16
+      "missing_runs": 17
     },
     "3b79c45f900cf1012e7107775158@montreal-performing-arts": {
       "source": "tangente",
@@ -909,7 +896,7 @@
       "url": "https://tangentedanse.ca/evenement/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 16
+      "missing_runs": 17
     },
     "56a18096e5cbc2b33f1749676b06@montreal-performing-arts": {
       "source": "tangente",
@@ -922,7 +909,7 @@
       "url": "https://tangentedanse.ca/evenement/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 16
+      "missing_runs": 17
     },
     "6ddb15565bf61e8bbd4b24ee2834@montreal-performing-arts": {
       "source": "tangente",
@@ -935,7 +922,7 @@
       "url": "https://tangentedanse.ca/evenement/pierre-marc-ouellette-jacques-poulin-denis-medhi-walerski/",
       "description": "Contemporary dance performance.",
       "status": "CANCELLED",
-      "missing_runs": 16
+      "missing_runs": 17
     }
   }
 }
