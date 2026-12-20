@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-19T16:42:07.799323-05:00",
-  "count": 70,
-  "cancelled": 5,
+  "generated": "2026-12-20T00:39:51.479945-05:00",
+  "count": 71,
+  "cancelled": 2,
   "sources": {
-    "la-chapelle": 34,
-    "tangente": 14
+    "la-chapelle": 35,
+    "tangente": 13
   },
   "errors": {
     "agora": "Expecting value: line 1 column 1 (char 0)",
