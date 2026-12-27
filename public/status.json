@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T08:59:10.474166-05:00",
+  "generated": "2026-12-27T17:39:44.381765-05:00",
   "count": 77,
   "cancelled": 1,
   "sources": {
@@ -8,6 +8,6 @@
     "agora": 26
   },
   "errors": {
-    "mai": "Client error '403 Forbidden' for url 'https://m-a-i.qc.ca/wp-json/wp/v2/event?per_page=30&_fields=id,link,title'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    "mai": "No current MAI performances found"
   }
 }
